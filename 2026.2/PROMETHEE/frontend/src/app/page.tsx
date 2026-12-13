@@ -68,12 +68,14 @@ export default function Home() {
   }, []);
 
   // espera a API responder (no plano grátis do Render ela demora para iniciar)
+  const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     let cancelled = false;
     (async () => {
+      setServer("checking");
       const slow = setTimeout(() => !cancelled && setServer("waking"), 1500);
       const started = Date.now();
-      while (!cancelled && Date.now() - started < 120_000) {
+      while (!cancelled && Date.now() - started < 180_000) {
         if (await api.health()) {
           clearTimeout(slow);
           setServer("ready");
@@ -93,7 +95,7 @@ export default function Home() {
     return () => {
       cancelled = true;
     };
-  }, [loadExample]);
+  }, [loadExample, attempt]);
 
   // recalcula quando os dados mudam (com debounce)
   useEffect(() => {
@@ -249,7 +251,14 @@ export default function Home() {
       {server === "waking" && (
         <Notice>Conectando ao servidor. Ele fica no plano gratuito do Render e pode levar até 1 minuto para acordar.</Notice>
       )}
-      {server === "down" && <Notice tone="error">Não foi possível conectar ao servidor. Tente recarregar a página.</Notice>}
+      {server === "down" && (
+        <Notice tone="error">
+          O servidor não respondeu.{" "}
+          <button type="button" onClick={() => setAttempt((n) => n + 1)} className="font-medium underline underline-offset-2">
+            Tentar de novo
+          </button>
+        </Notice>
+      )}
       {apiError && <Notice tone="error">{apiError}</Notice>}
     </>
   );

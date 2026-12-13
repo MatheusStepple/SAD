@@ -4,11 +4,25 @@ export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:800
 
 export class ApiError extends Error {}
 
+// junta o sinal de quem chamou com um tempo máximo, para nenhuma chamada ficar presa
+function withTimeout(ms: number, signal?: AbortSignal | null): AbortSignal {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(new DOMException("timeout", "TimeoutError")), ms);
+  const stop = () => {
+    clearTimeout(timer);
+    ctrl.abort(signal?.reason);
+  };
+  if (signal?.aborted) stop();
+  else signal?.addEventListener("abort", stop, { once: true });
+  return ctrl.signal;
+}
+
 async function request(path: string, init?: RequestInit): Promise<Response> {
   let res: Response;
   try {
-    res = await fetch(`${API_URL}${path}`, init);
-  } catch {
+    res = await fetch(`${API_URL}${path}`, { ...init, signal: withTimeout(60_000, init?.signal) });
+  } catch (e) {
+    if (init?.signal?.aborted) throw e;
     throw new ApiError("Não foi possível falar com o servidor. Confira a conexão e tente de novo.");
   }
   if (!res.ok) {
@@ -36,7 +50,7 @@ const json = (body: unknown): RequestInit => ({
 
 export async function health(): Promise<boolean> {
   try {
-    const res = await fetch(`${API_URL}/health`, { cache: "no-store" });
+    const res = await fetch(`${API_URL}/health`, { cache: "no-store", signal: withTimeout(10_000) });
     return res.ok;
   } catch {
     return false;
