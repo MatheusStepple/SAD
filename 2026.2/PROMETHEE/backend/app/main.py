@@ -34,7 +34,7 @@ app = FastAPI(
     lifespan=lifespan,
     title="PROMETHEE API",
     description="PROMETHEE I e II, mapa GAIA e estabilidade dos pesos (SAD · CIn-UFPE).",
-    version="1.0.0",
+    version="1.1.0",
 )
 
 origins = [o.strip() for o in os.getenv("CORS_ORIGINS", "http://localhost:3000").split(",") if o.strip()]

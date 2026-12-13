@@ -5,7 +5,7 @@ Projeto da disciplina Sistemas de Apoio à Decisão (CIN0192), CIn-UFPE, 2026.2,
 Aplicação web para apoiar qualquer escolha entre várias opções: você cadastra as alternativas e os critérios, ajusta os pesos e vê o ranking que os métodos montam. O núcleo é o PROMETHEE I e II, e o resultado também é comparado com TOPSIS e soma ponderada. O sistema replica o exemplo das 6 usinas hidrelétricas do artigo de Brans, Vincke e Mareschal (1986) e inclui o plano GAIA e uma análise de sensibilidade dos pesos.
 
 - Aplicação: https://promethee-sad.vercel.app
-- API: https://promethee-api.onrender.com/docs (plano gratuito do Render: a primeira chamada pode levar até 1 minuto)
+- API: https://promethee-api.onrender.com/docs
 - Artigo base: BRANS, J. P.; VINCKE, Ph.; MARESCHAL, B. How to select and how to rank projects: the PROMETHEE method. *European Journal of Operational Research*, v. 24, n. 2, p. 228-238, 1986. DOI: [10.1016/0377-2217(86)90044-5](https://doi.org/10.1016/0377-2217(86)90044-5)
 
 ## Equipe
@@ -183,7 +183,7 @@ API no Render:
 1. New > Blueprint, escolhendo este repositório. O `render.yaml` já tem os comandos.
 2. Configurar a variável `CORS_ORIGINS` com o endereço do frontend na Vercel.
 
-No plano gratuito o serviço "dorme" depois de 15 minutos sem uso, então o primeiro acesso pode demorar cerca de 1 minuto.
+No plano gratuito o serviço "dorme" depois de 15 minutos sem uso. Para evitar isso a API chama o próprio `/health` a cada 10 minutos (`backend/app/keepalive.py`). Se o Render reiniciar o serviço, o primeiro acesso pode demorar cerca de 1 minuto, e o site espera e tenta de novo sozinho.
 
 Frontend na Vercel:
 
