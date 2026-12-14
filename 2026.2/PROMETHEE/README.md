@@ -7,6 +7,7 @@ Aplicação web para apoiar qualquer escolha entre várias opções: você cadas
 - Aplicação: https://promethee-sad.vercel.app
 - API: https://promethee-api-tawny.vercel.app/docs
 - Slides do seminário: [docs/PROMETHEE_Seminario.pptx](docs/PROMETHEE_Seminario.pptx)
+- Documento de entrega (links e integrantes): [docs/entrega_PROMETHEE.pdf](docs/entrega_PROMETHEE.pdf)
 - Artigo base: BRANS, J. P.; VINCKE, Ph.; MARESCHAL, B. How to select and how to rank projects: the PROMETHEE method. *European Journal of Operational Research*, v. 24, n. 2, p. 228-238, 1986. DOI: [10.1016/0377-2217(86)90044-5](https://doi.org/10.1016/0377-2217(86)90044-5)
 
 ## Equipe
@@ -70,6 +71,7 @@ Exemplos incluídos:
   docs/
     replicacao.md            comparação com o artigo
     PROMETHEE_Seminario.pptx slides do seminário
+    entrega_PROMETHEE.pdf    documento de entrega
 ```
 
 ## Método
