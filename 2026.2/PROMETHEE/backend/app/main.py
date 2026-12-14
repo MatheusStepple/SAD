@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 import os
-from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
@@ -12,7 +11,6 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, Response
 
 from .comparacao import compare
-from . import keepalive
 from .gaia import gaia
 from .io_csv import parse_problem_csv, problem_to_csv, result_to_csv
 from .promethee import FUNCTION_NAMES, REQUIRED_PARAMS, PrometheeError, solve
@@ -23,18 +21,10 @@ from .sensitivity import stability
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 MAX_CSV_BYTES = 1_000_000
 
-
-@asynccontextmanager
-async def lifespan(_app: FastAPI):
-    keepalive.start()
-    yield
-
-
 app = FastAPI(
-    lifespan=lifespan,
     title="PROMETHEE API",
     description="PROMETHEE I e II, mapa GAIA e estabilidade dos pesos (SAD · CIn-UFPE).",
-    version="1.1.0",
+    version="1.2.0",
 )
 
 origins = [o.strip() for o in os.getenv("CORS_ORIGINS", "http://localhost:3000").split(",") if o.strip()]

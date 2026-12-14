@@ -5,7 +5,7 @@ Projeto da disciplina Sistemas de Apoio à Decisão (CIN0192), CIn-UFPE, 2026.2,
 Aplicação web para apoiar qualquer escolha entre várias opções: você cadastra as alternativas e os critérios, ajusta os pesos e vê o ranking que os métodos montam. O núcleo é o PROMETHEE I e II, e o resultado também é comparado com TOPSIS e soma ponderada. O sistema replica o exemplo das 6 usinas hidrelétricas do artigo de Brans, Vincke e Mareschal (1986) e inclui o plano GAIA e uma análise de sensibilidade dos pesos.
 
 - Aplicação: https://promethee-sad.vercel.app
-- API: https://promethee-api.onrender.com/docs
+- API: https://promethee-api.vercel.app/docs
 - Artigo base: BRANS, J. P.; VINCKE, Ph.; MARESCHAL, B. How to select and how to rank projects: the PROMETHEE method. *European Journal of Operational Research*, v. 24, n. 2, p. 228-238, 1986. DOI: [10.1016/0377-2217(86)90044-5](https://doi.org/10.1016/0377-2217(86)90044-5)
 
 ## Equipe
@@ -43,7 +43,7 @@ Exemplos incluídos:
 - Backend: Python, FastAPI, NumPy, ReportLab e Matplotlib (gráficos do PDF)
 - Frontend: Next.js 15, React, TypeScript e Tailwind CSS
 - Testes: pytest
-- Deploy: Render (API) e Vercel (frontend)
+- Deploy: Vercel (API e frontend, em dois projetos)
 
 ## Estrutura
 
@@ -59,6 +59,7 @@ Exemplos incluídos:
       report_pdf.py    relatório em PDF
       schemas.py       modelos da API
       main.py          rotas FastAPI
+    index.py           ponto de entrada da API na Vercel
     data/              exemplos em JSON
     tests/
   frontend/
@@ -66,7 +67,6 @@ Exemplos incluídos:
     src/components/    componentes da interface (Landing, Article, Champion, editores, gráficos)
     src/lib/           chamadas à API, exemplos extras e funções auxiliares
   docs/replicacao.md   comparação com o artigo
-  render.yaml          configuração do Render
 ```
 
 ## Método
@@ -119,6 +119,7 @@ A documentação da API fica em http://localhost:8000/docs.
 Para rodar os testes:
 
 ```bash
+pip install -r requirements-dev.txt
 python -m pytest
 ```
 
@@ -178,17 +179,19 @@ A primeira coluna é o rótulo da linha. As linhas `peso`, `sentido`, `funcao`, 
 
 ## Deploy
 
-API no Render:
+API e frontend ficam na Vercel, em dois projetos ligados ao mesmo repositório. Todo push no branch `2026.2-promethee` atualiza os dois.
 
-1. New > Blueprint, escolhendo este repositório. O `render.yaml` já tem os comandos.
-2. Configurar a variável `CORS_ORIGINS` com o endereço do frontend na Vercel.
+API:
 
-No plano gratuito o serviço "dorme" depois de 15 minutos sem uso. Para evitar isso a API chama o próprio `/health` a cada 10 minutos (`backend/app/keepalive.py`). Se o Render reiniciar o serviço, o primeiro acesso pode demorar cerca de 1 minuto, e o site espera e tenta de novo sozinho.
+1. Importar o repositório e escolher `2026.2/PROMETHEE/backend` como Root Directory. A Vercel reconhece o FastAPI pelo `index.py`.
+2. Configurar `CORS_ORIGINS` com o endereço do frontend e `CORS_ORIGIN_REGEX` com `https://.*\.vercel\.app` (libera os links de pré-visualização).
 
-Frontend na Vercel:
+Frontend:
 
 1. Importar o repositório e escolher `2026.2/PROMETHEE/frontend` como Root Directory.
-2. Configurar a variável `NEXT_PUBLIC_API_URL` com o endereço da API no Render.
+2. Configurar `NEXT_PUBLIC_API_URL` com o endereço da API.
+
+Na Vercel a API não fica "dormindo": quando passa um tempo sem uso, a primeira chamada leva poucos segundos.
 
 ## Referências
 

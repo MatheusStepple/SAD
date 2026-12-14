@@ -67,7 +67,7 @@ export default function Home() {
     }
   }, []);
 
-  // espera a API responder (no plano grátis do Render ela demora para iniciar)
+  // espera a API responder (depois de um tempo parada, a primeira chamada demora um pouco)
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     let cancelled = false;
@@ -249,7 +249,7 @@ export default function Home() {
   const notices = (
     <>
       {server === "waking" && (
-        <Notice>Conectando ao servidor. Ele fica no plano gratuito do Render e pode levar até 1 minuto para acordar.</Notice>
+        <Notice>Conectando ao servidor...</Notice>
       )}
       {server === "down" && (
         <Notice tone="error">

@@ -3,9 +3,14 @@
 from __future__ import annotations
 
 import io
+import os
+import tempfile
 from datetime import datetime
 
-import matplotlib
+# na Vercel só a pasta temporária aceita escrita (cache de fontes do matplotlib)
+os.environ.setdefault("MPLCONFIGDIR", os.path.join(tempfile.gettempdir(), "matplotlib"))
+
+import matplotlib  # noqa: E402
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
