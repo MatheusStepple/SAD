@@ -2,7 +2,7 @@
 %“Œ‹ž ReportLab Generated PDF document http://www.reportlab.com
 1 0 obj
 <<
-/F1 2 0 R /F2 5 0 R
+/F1 2 0 R /F2 5 0 R /F3 6 0 R /F4 13 0 R
 >>
 endobj
 2 0 obj
@@ -28,61 +28,71 @@ Gb",kF^We?)oqj,>DcC1(0[fL]=YZ`(h3u@%35iop;:IWE8P'E@(<fbL:b&3X$DfUe1JGLI[=;[QfO=B
 endobj
 5 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 6 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/MatheusStepple/SAD/blob/2026.2-promethee/2026.2/PROMETHEE/docs/PROMETHEE_Seminario.pptx)
->> /Border [ 0 0 0 ] /Rect [ 272.4567 361.3652 431.9467 374.8652 ] /Subtype /Link /Type /Annot
+/BaseFont /Times-Roman /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MatheusStepple/SAD/tree/2026.2-promethee/2026.2/PROMETHEE)
->> /Border [ 0 0 0 ] /Rect [ 272.4567 324.3652 525.8867 337.8652 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/MatheusStepple/SAD/blob/2026.2-promethee/2026.2/PROMETHEE/docs/PROMETHEE_Seminario.pptx)
+>> /Border [ 0 0 0 ] /Rect [ 218.0434 365.5288 369.7114 379.9288 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/adielfilho/SAD/pull/29)
->> /Border [ 0 0 0 ] /Rect [ 272.4567 287.3652 419.1867 300.8652 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/MatheusStepple/SAD/tree/2026.2-promethee/2026.2/PROMETHEE)
+>> /Border [ 0 0 0 ] /Rect [ 179.3794 347.5288 341.7154 361.9288 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://promethee-sad.vercel.app)
->> /Border [ 0 0 0 ] /Rect [ 272.4567 250.3652 388.6167 263.8652 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/adielfilho/SAD/pull/29)
+>> /Border [ 0 0 0 ] /Rect [ 180.3754 329.5288 348.7234 343.9288 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://promethee-api-tawny.vercel.app/docs)
->> /Border [ 0 0 0 ] /Rect [ 272.4567 213.3652 439.1867 226.8652 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://promethee-sad.vercel.app)
+>> /Border [ 0 0 0 ] /Rect [ 195.0154 311.5288 318.3034 325.9288 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MatheusStepple/SAD/blob/2026.2-promethee/2026.2/PROMETHEE/README.md)
->> /Border [ 0 0 0 ] /Rect [ 272.4567 176.3652 395.2667 189.8652 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://promethee-api-tawny.vercel.app/docs)
+>> /Border [ 0 0 0 ] /Rect [ 142.7074 293.5288 323.3194 307.9288 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://doi.org/10.1016/0377-2217\(86\)90044-5)
->> /Border [ 0 0 0 ] /Rect [ 272.4567 139.3652 447.0067 152.8652 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/MatheusStepple/SAD/blob/2026.2-promethee/2026.2/PROMETHEE/README.md)
+>> /Border [ 0 0 0 ] /Rect [ 174.0394 275.5288 243.0394 289.9288 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
-/Annots [ 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R ] /Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 16 0 R /Resources <<
+/BaseFont /Times-Italic /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://doi.org/10.1016/0377-2217\(86\)90044-5)
+>> /Border [ 0 0 0 ] /Rect [ 238.6954 185.5288 393.0154 199.9288 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/Annots [ 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 14 0 R ] /Contents 19 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 18 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.f27c46c9edf907810b33652fa52ed687 3 0 R
 >>
@@ -92,59 +102,61 @@ endobj
 >> /Type /Page
 >>
 endobj
-14 0 obj
-<<
-/PageMode /UseNone /Pages 16 0 R /Type /Catalog
->>
-endobj
-15 0 obj
-<<
-/Author (Daniel Ramos, Felipe Leite, Matheus Henrique, Matheus Stepple) /CreationDate (D:20261213214014-03'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261213214014-03'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
-  /Subject (\(unspecified\)) /Title (Entrega - Projeto PROMETHEE) /Trapped /False
->>
-endobj
 16 0 obj
 <<
-/Count 1 /Kids [ 13 0 R ] /Type /Pages
+/PageMode /UseNone /Pages 18 0 R /Type /Catalog
 >>
 endobj
 17 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2000
+/Author (Daniel Ramos, Felipe Leite, Matheus Henrique, Matheus Stepple) /CreationDate (D:20261213214250-03'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261213214250-03'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+  /Subject (\(unspecified\)) /Title (Projeto PROMETHEE - Entrega) /Trapped /False
+>>
+endobj
+18 0 obj
+<<
+/Count 1 /Kids [ 15 0 R ] /Type /Pages
+>>
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1316
 >>
 stream
-Gatm<>BALX'RnB33);VM-O<ARAF#?\d^#&n.F?@(0XE".8C[K:gSE[)qE;,)")4D7FY\f9N\#VAI-2h)3;?.Is2u8;Hj9OB$C&AC"k4b<bcY>148F%dKZfeUJ5D;)?N=NYpGdm)mNfW8".'WL!Y/IU_L*t$'$2O8OD@t34o'n<d,m#/"S'"k5tIUNJhoM-`I\\'0NKcgN!S<L?3BPiJ!oHh5O!d$R(r:3;X/3I*C$4B_KBjRQ/YJm,4K$.i`Y$6iO2'.M&ufPT(`'`T5DCfPYj%Y4FNs@BI2@N%S[Y4d25]h17E,U-=,U8ILr0"(;f=6&*)!2a`KWb$qG7s)NH.s/&74TUWJ;-p%bMDRl<%u!jfA_gO0`0^J>f_D*-`t&I92E5(<T+GRYHLG3iiEbUm5f;rT"-%H%VbP^*V0L2jLce'CllR\bW3l,>WM^M2Zp^39R[a1?ri9B&ebhe:r.5<)UtQo"B7W@:F[X2:SQA>r-$d5s&392jar2m&E$LC)DAEgrsW!e\k`#VJhnT=4U`*csY3h!D7d3UX<Vp.*Sl!I3p8JQ8;P'iuF\VFtKq4G*U-b7nhA2qOhXqpB(EcHa<*i->lUl:]!7NEXm-7d*J@:-kg$8P9611sR9cUPGgr"*Ndt"&SsSYamde8(`)#`-(2U<fb^L;X1l!iW%mLkQ,4]!KY;Cqi#b\</Gb<M2KcVp<lSSR7tM`2PmQhY#TbNf*/h=8T)8ET?L&'SY;le!8ZV)fkd*00]T'meR&(K_`_'B@lLsME.]^Y9SJVsf?sS'0>Q9gf9H=mBM8t/BMkeB1j;rk4%Gm#1\bdLj]>]<7a-"[]N5]B4=UFfIm[TXU%bR#\]/9_fkDCL0ZNk,j"m`aUllGK%E8L?;GcSQ0FJP^:uP7p&t8&/`T(bcW#U"KFN$9j<LDK#R,-Oma&?Z^4"\l_6'`_[>_VGO9Uqr)BnORrVIR-'I^Y^DW2K$3OXfO]\T1Ao.)-d/U)[5H\A;_p@hA=Q/1K:/eqH\7inf@`o%`?6bgBaa7pA(.8Sc@/%G*fRc>,h;XE8=ugkb&X74B\gfm7)ONUY!sS:DZE*M<)A3oASIoq9S/^u_:NRkdaoc.TDEHICi6%,,@CkHKK1ZZuSkH@W=bk2NU_EL^e()Ir0#'e%YA:p&=$!I:kiGF*+q6+q+m@ri@8]"L/aB#GL'd,fg[-Mb6F:dD&GPBOC@>uBDFZ.X7a*6]ZF0"UVf6H:FXKVC,$7rQUe;:q#4G2$630Iu5Af&e+ZP%E_c/4A'Ke&"5%a9t]*]#<dHFjPQ2ah-8V#igH$i7M,PH5+2;O6u11gP>%!kdUBMhl4#A6M-O@#=tQ:l%kSGNn*'Y.3Y1m5-qMC1cO(BJ$nZ0BSrY&,b8=p>@9X$hD\_D%l6t^Z)[1EAh?eXMXG^ugr0cgeNDZUnp\7pQkB3i0lC`GIl\EU6)h9G0Y(nrT-KE/*KbQXN["+B/;=>VB'[aNc&ZFS\mE=PBNj_/!Xk7[W`QX.[`Z@857EP>iljc&p`oc]iV,,b@@tY/FC?'PL9B\X)6Dn!oke?&A^.+BXjFK7VfpC5!EG)$8/2jB:%qhkg<@no<(J'P^=3`l=a#<=?Znlbm21HnPOc;rc*WdP_YFI<c4tMp8I1Z_..-Hg_KLSMp2[?L-f?#.,E@YV%65mo]i'8SrnF0GDp-f7SikS(d2EIKf;%Kf=WSS=6bEukVI]asn>%I4UpamdL$a_dDL%q5(Xsrgk`@,"aFM!nVV43Z%U[U"$/f)Xd1^:9'/hq=\%eNF]Ucn&n!hE,;B"qa%3KN_r.l]GO>O`<j0b16<:h3_pNqirIsu,iOcJII4oUBiJ)fFQ'>-ioNt5$YL^ami?3B7$n[5hC41"u<&S!mH*'T6n^pcaUfS[=L7tec\7-T^;LQ<Y:gQpd];;h<*!ZX?1SF(U"Rf9hc:.ZJ@^"5EZ5dKd(hk,CNl4U1qO5J)So[9i5)2.jaNYhA4WOD3KqW;mHI7#6Lr"&;=K*_~>endstream
+Gat=+>Ec'V&:X@ToV7o(OdY/`Cn=bJX=*<[a>oLjX&:A+apC$I^tg9N50\tOF][[,<`&o]e)/dUF\b@j_]O<=/eW[>+$+fWP_$RPWY6EN-ZK%(Ns;^;RACKg',Hr^-T2V>fAULD&<0UuCSXh%ft+,*D05V(9E%n3Z=MNQ2]&n2QaUK4Wm*O_%CQZR-:8I@m&@uHpcE`,E@5XFoO])UI;Zi[,<4E3lg205K]o#&$%@L(fT)RPfa1-HYVdHYq]Rf2NX"BGD`[)B4W!s4ch3eU^qUQ7)`bfkYMJ^hptrpf"krEH@[,/HVq,_3-te2P7YRr0NdPbM@Mt.$@rF?e)YF>@B925Hq0=rSD:aKZhncR?_TbHDVGU[@,fh-ni1qi#0]T_K4h6Ahr5\?Afc?#.C9uS6["2r8,]&P8rGEG0$@3XrC,$oS]0\U$e<5=q7P]^I'X-"0Cr^]8E*Q>7_>-m&=YG=]m0tHZ)X$qtk]^/XR!@YblT_s5L<a'@R=#JSOH3IJJBY/]f'V1rIBUlW?sUk:/AQ%M^OpYMLi-O_*6.$f,W:"c\kJM.,V$"VaLF_'XJ<LgUK#*oN!`_*dFDd"FYjMaQ/(Hi.+_Vo@oLDc^"1r@3h$m?:#d/+\G-pV+1p6a'J#fiaJb+K\9XMo$Jo]\2/[1A%6K2;$qTm+&]D'/gKb6:cY.5/*6@SV6^&.M`_e.h9.@qn'!4fW=etKE%H)E%dW/]5In`SB!,Y8q(B;nBTq@(@iZSH`HPV?j/BljN0ERh><?;l2DXu-#5=`\-1FEQqFK1R,)=L7i?4@8.<+.iq2DuIpcbUg&cu7s[#u!6s%%0N.kJ\_O6.r*$AWnaoG>_\s@<N(qg?Co8'9n4hZM$+O?Hg'EL5q$[)Fo\cF_#?M\Q:fk^a@<*+u'V6SHg<`OkE(@,Y6DM,a^RYPnaUAD5Jb**:U%Bi\h,J;O@kF5Ru5@>m.@sIuf,(6FEc>J=1PWV?O/b;rbkq2R*NmV`/]^+Q#@08QZ':Y<DfRZo9?_U1XZ$+I=s3)uVIum%gRi%2h5ViX!"0k/W#9luGK84D-Kf_&'1(ngf),N4Qd9/XWX/B'=L-[/9&L[GZVOUO%Wgm!l9F'G.?5=Da\g$3'[Z9IYM\pccFt<5Hu[;5us:A/k2:?a"E*h+abE)6DeTg19Ll#.9,(.^Pe(<-dfO>R&kj<NY$7DmnSXm%#oF"Y%9V'Q(iY$`GX2dCo'?I8Z'_Q\F,?\7N&cUXlLqbh8PH-\^D8C8=7qQ_u"LC*.jOPGV3+'Cfgfo5F\9aqg#Vs2efCWH(0TBA^W!G&1LDKuX-+kSI\~>endstream
 endobj
 xref
-0 18
+0 20
 0000000000 65535 f 
 0000000073 00000 n 
-0000000114 00000 n 
-0000000221 00000 n 
-0000031684 00000 n 
-0000078139 00000 n 
-0000078251 00000 n 
-0000078509 00000 n 
-0000078737 00000 n 
-0000078930 00000 n 
-0000079114 00000 n 
-0000079310 00000 n 
-0000079549 00000 n 
-0000079748 00000 n 
-0000080074 00000 n 
-0000080144 00000 n 
-0000080490 00000 n 
-0000080551 00000 n 
+0000000135 00000 n 
+0000000242 00000 n 
+0000031705 00000 n 
+0000078160 00000 n 
+0000078268 00000 n 
+0000078377 00000 n 
+0000078635 00000 n 
+0000078863 00000 n 
+0000079056 00000 n 
+0000079241 00000 n 
+0000079437 00000 n 
+0000079676 00000 n 
+0000079787 00000 n 
+0000079986 00000 n 
+0000080313 00000 n 
+0000080383 00000 n 
+0000080729 00000 n 
+0000080790 00000 n 
 trailer
 <<
 /ID 
-[<37151d1dcc4db9680599dfca51898251><37151d1dcc4db9680599dfca51898251>]
+[<97f37dda2c0d2ceadcb7853842e12537><97f37dda2c0d2ceadcb7853842e12537>]
 % ReportLab generated PDF document -- digest (http://www.reportlab.com)
 
-/Info 15 0 R
-/Root 14 0 R
-/Size 18
+/Info 17 0 R
+/Root 16 0 R
+/Size 20
 >>
 startxref
-82643
+82198
 %%EOF
